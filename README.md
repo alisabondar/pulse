@@ -1,5 +1,7 @@
 # Pulse
 
+[![CI](https://github.com/alisabondar/pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/alisabondar/pulse/actions/workflows/ci.yml)
+
 A clinician-facing patient dashboard, built HIPAA-ready: encrypted at rest, audited on every view,
 and an AI summary that can't leak who the patient is. Designed for desktops and iPads in the exam
 room. All data is synthetic.
@@ -12,6 +14,10 @@ clinician views, and the audit log.
 ```bash
 git clone https://github.com/alisabondar/pulse.git && cd pulse && ./dev.sh
 ```
+
+**Stack:** React 19, TypeScript, Vite, Tailwind CSS and TanStack Query on the front end; FastAPI,
+async SQLAlchemy, PostgreSQL and Alembic on the back end; Microsoft Presidio for de-identification
+and Gemini for summaries; Docker Compose; Vitest, pytest and Playwright for tests.
 
 ## Run locally
 
@@ -50,4 +56,4 @@ patients (about a minute the first time), and prints the URLs:
 
 **Docs:** [getting started](docs/getting-started.md) · [development](docs/development.md) ·
 [security](docs/security.md) · [AI privacy](docs/ai-privacy.md) ·
-[performance](docs/performance.md) · [roadmap](docs/roadmap.md) · [decisions](docs/decisions.md)
+[performance](docs/performance.md) · [roadmap](docs/roadmap.md)
