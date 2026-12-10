@@ -4,10 +4,10 @@ A clinician-facing patient dashboard, built HIPAA-ready: encrypted at rest, audi
 and an AI summary that can't leak who the patient is. Designed for desktops and iPads in the exam
 room. All data is synthetic.
 
-[![Play the Pulse demo video: a patient chart with the AI summary, recent notes, and blood pressure trend](docs/demo-thumbnail.jpg)](docs/demo-walkthrough.mp4)
+https://github.com/user-attachments/assets/555bd116-5138-46be-997a-fa587b7fdcf0
 
-**[▶ Watch the demo](docs/demo-walkthrough.mp4)** (1:43, captioned): the AI summary, finalized notes,
-encrypted name search, front-desk vs. clinician views, and the audit log.
+**Demo** (1:43, captioned): the AI summary, finalized notes, encrypted name search, front-desk vs.
+clinician views, and the audit log.
 
 ```bash
 git clone https://github.com/alisabondar/pulse.git && cd pulse && ./dev.sh
