@@ -51,4 +51,4 @@ their own key: the free tier's rate limit is per key. If you share one, send it 
 | Logs | `docker compose logs -f api web` |
 
 More: [development](development.md), [security](security.md), [AI privacy](ai-privacy.md),
-[performance](performance.md), [roadmap](roadmap.md), [decisions](decisions.md).
+[performance](performance.md), [roadmap](roadmap.md).
